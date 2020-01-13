@@ -4,34 +4,75 @@ The toniebox communicates over https with its servers. It uses its Certificate A
 * prod.de.tbs.toys
 * rtnl.bxcl.de
 
-# Certificate conversion
+# Certificates
+
+## Certificate conversion
 To use the certificates and the rsa key with most tools you will need to convert it from DER to PEM
 ```
-openssl x509 -inform DER -outform PEM -in ca.der -out ca.crt
-openssl x509 -inform DER -outform PEM -in client.der -out client.crt
+openssl x509 -inform DER -outform PEM -in ca.der -out ca.cer
+openssl x509 -inform DER -outform PEM -in client.der -out client.cer
 openssl rsa -inform DER -outform PEM -in private.der -out private.key
 ```
 
-# Generate custom root ca certificate
+## Generate self signed root CA
 ```
-openssl genrsa -out ca-custom.key 4096
-openssl req -new -x509 -days 1826 -key ca-custom.key -out ca.crt
-```
-
-# CA Certificate conversion
-To use your generated ca certificate for the toniebox you will have to convert it back to DER format.
-```
-openssl x509 -inform PEM -outform DER -in ca-custom.crt -out ca-custom.der
+openssl genrsa -out ca.key 4096
+faketime '2015-11-04 00:00:00' openssl req -new -x509 -key ca.key -out ca.cer -days 9000 -subj '/C=DE/ST=NW/L=Duesseldorf/O=Boxine GmbH/CN=Boxine CA'
 ```
 
-# WIP Fake Server / Client - DOES NOT WORK!
-No data seems to be send or received this way
+## Generate domains certificates
+```
+openssl req -new -key ca.key -out rtnl.bxcl.de.req -subj '/C=DE/ST=NW/L=Duesseldorf/O=Boxine GmbH/CN=rtnl.bxcl.de'
+openssl req -new -key ca.key -out prod.de.tbs.toys.req -subj '/C=DE/ST=NW/L=Duesseldorf/O=Boxine GmbH/CN=prod.de.tbs.toys'
+faketime '2015-11-05 00:00:00' openssl x509 -req -in rtnl.bxcl.de.req -CA ca.cer -CAkey ca.key -set_serial 101 -days 10950 -outform PEM -out rtnl.bxcl.de.cer
+faketime '2015-11-05 00:00:00' openssl x509 -req -in prod.de.tbs.toys.req -CA ca.cer -CAkey ca.key -set_serial 101 -days 10950 -outform PEM -out prod.de.tbs.toys.cer
+```
+
+## Generate client certificate
+```
+openssl genrsa -out private.key 2048
+openssl req -utf8 -new -key private.key -out client.req -subj '/C=DE/ST=NRW/L=Düsseldorf/O=Boxine GmbH'
+openssl x509 -req -in client.req -CA ca.cer -CAkey ca.key -set_serial 101 -extensions client -days 10950 -outform PEM -out client.cer
+
+```
+
+## Certificate conversion
+To use your generated certificates/ley for the toniebox you will have to convert it back to DER format.
+```
+openssl x509 -inform PEM -outform DER -in ca.cer -out ca.der
+openssl x509 -inform PEM -outform DER -in client.cer -out client.der
+openssl rsa -inform PEM -outform DER -in private.key -out private.der
+```
+
+## Certificate upload
+```
+cc.py -p COM6 write_file z:\fakessl\box_fake\client.der /cert/client.der write_file z:\fakessl\box_fake\private.der /cert/private.der write_file z:\fakessl\fake\ca.der /cert/ca.der
+```
+
+## Concat certificates to PEM
+```
+cat ca.key ca.cer > ca.pem
+cat ca.key rtnl.bxcl.de.cer > rtnl.bxcl.de.pem
+cat ca.key prod.de.tbs.toys.cer > prod.de.tbs.toys.pem
+```
+
+# WIP Fake Server / Client
 https://github.com/toniebox-reverse-engineering/toniebox/tree/master/tools
 
-# SSLSplit Command - DOES NOT WORK!
-Connection isn't held
+# SSLSplit Command
 ```
-sslsplit -D -l /tmp/sslsplit/connections.log -j /tmp/sslsplit/ -S /tmp/sslsplit/logdir/ -c /tmp/sslsplit/ca.crt -k /tmp/sslsplit/ca.key -a /tmp/sslsplit/toniebox/client.crt -b /tmp/sslsplit/toniebox/private.key -W /tmp/sslsplit/gendir/ -M /tmp/sslsplit/sslkeylogfile.log -P https 0.0.0.0 8443
+sysctl -w net.ipv4.ip_forward=1
+iptables -t nat -F
+iptables -t nat -A PREROUTING -p tcp --dport 443 -j REDIRECT --to-ports 8443
+
+sslsplit -D -l /root/sslsplit/connections.log -j /root/sslsplit/ -S /root/sslsplit/logdir/ -a /root/sslsplit/toniebox/client.cer -b /root/sslsplit/toniebox/private.key -W /root/sslsplit/gendir/ -M /root/sslsplit/sslkeylogfile.log -t /root/sslsplit/certdir/ -A /root/sslsplit/certdir/prod.de.tbs.toys.pem -c /root/sslsplit/ca.cer -k /root/sslsplit/ca.key https 0.0.0.0 8443
+```
+
+# Debian openssl fix
+For debian you need to set minimum tls level from tlsv1.2 to tlsv1.0.
+See /etc/ssl/openssl.cnf 
+```
+MinProtocol = TLSv1.2
 ```
 
 # SSLSplit Tutorial
