@@ -1,14 +1,18 @@
 # Debug Port
-## General
-The debug port runs on 3.3V
-## Layout (Tonies logo bottom right)
+## Position of debug port on Toniebox-PCB
 
+![https://github.com/toniebox-reverse-engineering/toniebox/blob/master/pics/toniebox_pcb_debug_port.png](https://github.com/toniebox-reverse-engineering/toniebox/blob/master/pics/toniebox_pcb_debug_port.png)
+
+The debug port runs on `3.3 V`
+
+## Layout debug port
 ```
   10 9 8 7 6 
    1 2 3 4 5  
 ```
 
-Fitting cable is an expensive [Tag Connect TC2050-IDC-NL](http://www.tag-connect.com/Materials/TC2050-IDC-NL%20Datasheet.pdf), for hands-free debugging the [TC2050-CLIP](http://www.tag-connect.com/TC2050-CLIP) is needed.
+![https://github.com/toniebox-reverse-engineering/toniebox/blob/master/pics/debug_port_pin_out.png](https://github.com/toniebox-reverse-engineering/toniebox/blob/master/pics/debug_port_pin_out.png)
+
 
 | Pin | Function | Comment               |
 | --- | -------- | --------------------- |
@@ -23,6 +27,13 @@ Fitting cable is an expensive [Tag Connect TC2050-IDC-NL](http://www.tag-connect
 | 9   | SOP2     | 21 (indirect SOP0 35) |
 | 10  | ?        |                       |
 
+# Tag-Connector for debug port
+
+To connect to the debug port a Tag-Connector can be used.
+
+Datasheet: [Tag Connect TC2050-IDC-NL](http://www.tag-connect.com/Materials/TC2050-IDC-NL%20Datasheet.pdf)
+
+Available at: [TC2050-CLIP](http://www.tag-connect.com/TC2050-CLIP)
 
 # Extract Firmware
 ## Introduction
