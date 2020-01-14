@@ -21,11 +21,11 @@ The debug port runs on `3.3 V`
 | 3   | VCC      | 3.3V                  |
 | 4   | RST      | 32                    |
 | 5   | GND      |                       |
-| 6   | ?        |                       |
+| 6   | ?        | 45                    |
 | 7   | TCK      | 19                    |
 | 8   | TMS      | 20                    |
 | 9   | SOP2     | 21 (indirect SOP0 35) |
-| 10  | ?        |                       |
+| 10  | ?        | U3                    |
 
 # Tag-Connector for debug port
 
