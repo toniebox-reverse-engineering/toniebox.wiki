@@ -35,12 +35,17 @@ Datasheet: [Tag Connect TC2050-IDC-NL](http://www.tag-connect.com/Materials/TC20
 
 Available at: [Tag Connect TC2050-IDC-NL](http://www.tag-connect.com/TC2050-IDC-NL)
 
+# Boot Mode
+The CC3200 device implements a sense-on-power (SoP) scheme to switch between two modes that are available within the Tonie project. (To switch between the boot modes a restart of the device is needed.)
+## SWD Mode
+SOP2 (pin 9) low will activate the functional mode with a 2-wire SWD mapped to TCK (pin 7) and TMS (pin 8) of the debug port 
+## UART mode
+SOP2 (pin 9) high will activate the UART load mode to flash the system during development and in OEM assembly line
+
 # Extract Firmware
 To activate UART Mode, SOP2 (pin 9) needs to be pulled high.
 ## Introduction
-Grab your favourite USB-UART 3.3V interface, recommending those with DTR and RTS port to automate board reset + bootflag (SOP2). You may also use a CC3200 Launchpad, but then you will need to reset it by hand.
-## Bootloader
-To be able to extract the firmware you will need to pull SOP2 high and reset the device.
+Grab your favourite USB-UART 3.3V interface, recommending those with DTR and RTS port to automate board reset + boot mode (SOP2 / pin9 = high). You may also use a CC3200 Launchpad, but then you will need to reset it by hand.
 ## Toolset
 Use [cc3200tool](https://github.com/ALLTERCO/cc3200tool) to extract the firmware.
 1. Extract full firmware `cc3200tool -p /dev/ttyUSB2 --sop2 ~dtr --reset rts read_flash firmware.dmp`
@@ -50,4 +55,4 @@ Use [cc3200tool](https://github.com/ALLTERCO/cc3200tool) to extract the firmware
 # SWD debug mode
 By pulling SOP2 (pin 9) low, SWD debug mode on TCK (pin 7) and TMS (pin 8) can be activated.
 
-(...this needs to be verified. NOT TESTED YET!)
+(...SWD mode needs to be verified. NOT TESTED YET!)
