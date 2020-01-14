@@ -36,7 +36,7 @@ Datasheet: [Tag Connect TC2050-IDC-NL](http://www.tag-connect.com/Materials/TC20
 Available at: [Tag Connect TC2050-IDC-NL](http://www.tag-connect.com/TC2050-IDC-NL)
 
 # Boot Mode
-The CC3200 device implements a sense-on-power (SoP) scheme to switch between two modes that are available within the Tonie project. (To switch between the boot modes a restart of the device is needed.)
+The CC3200 device implements a sense-on-power (SoP) scheme to switch between two modes that are available within the Tonie project. (To switch between the boot modes a restart of the device is needed.) [CC3200 datasheet 5.9.3](http://www.ti.com/lit/ds/symlink/cc3200.pdf)
 ## SWD Mode
 SOP2 (pin 9) low will activate the functional mode with a 2-wire SWD mapped to TCK (pin 7) and TMS (pin 8) of the debug port 
 ## UART mode
