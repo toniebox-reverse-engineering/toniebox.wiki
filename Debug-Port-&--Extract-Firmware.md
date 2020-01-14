@@ -33,7 +33,7 @@ To connect to the debug port a Tag-Connector can be used.
 
 Datasheet: [Tag Connect TC2050-IDC-NL](http://www.tag-connect.com/Materials/TC2050-IDC-NL%20Datasheet.pdf)
 
-Available at: [TC2050-CLIP](http://www.tag-connect.com/TC2050-CLIP)
+Available at: [Tag Connector TC2050-IDC-NL](http://www.tag-connect.com/TC2050-IDC-NL)
 
 # Extract Firmware
 ## Introduction
