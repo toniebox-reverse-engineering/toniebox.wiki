@@ -2,25 +2,27 @@
 ## General
 The debug port runs on 3.3V
 ## Layout (Tonies logo bottom right)
-`0 1 2 3 4`
 
-`5 6 7 8 9`
+```
+  10 9 8 7 6 
+   1 2 3 4 5  
+```
 
-Fitting cable is an expensive Tag Connect TC2050-IDC-NL
-http://www.tag-connect.com/Materials/TC2050-IDC-NL%20Datasheet.pdf
+Fitting cable is an expensive [Tag Connect TC2050-IDC-NL](http://www.tag-connect.com/Materials/TC2050-IDC-NL%20Datasheet.pdf), for hands-free debugging the [TC2050-CLIP](http://www.tag-connect.com/TC2050-CLIP) is needed.
 
-## Pinout
-0. ???
-1. TCK 19
-2. TMS 20
-3. SOP2 21 (indirect SOP0 35)
-4. ???
+| Pin | Function | Comment               |
+| --- | -------- | --------------------- |
+| 1   | TX       | 55                    |
+| 2   | RX       | 57                    |
+| 3   | VCC      | 3.3V                  |
+| 4   | RST      | 32                    |
+| 5   | GND      |                       |
+| 6   | ?        |                       |
+| 7   | TCK      | 19                    |
+| 8   | TMS      | 20                    |
+| 9   | SOP2     | 21 (indirect SOP0 35) |
+| 10  | ?        |                       |
 
-5. GND
-6. RST 32
-7. VCC (3.3V)
-8. RX 57
-9. TX 55
 
 # Extract Firmware
 ## Introduction
