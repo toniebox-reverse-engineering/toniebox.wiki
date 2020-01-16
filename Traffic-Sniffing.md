@@ -59,13 +59,14 @@ cat ca.key prod.de.tbs.toys.cer > prod.de.tbs.toys.pem
 # WIP Fake Server / Client
 https://github.com/toniebox-reverse-engineering/toniebox/tree/master/tools
 
-# SSLSplit Command
+# SSLSplit
+As SSLSplit doesn't clone the timestamps you will have to compile sslsplit yourself, including this [https://github.com/droe/sslsplit/pull/265](Pull request).
 ```
 sysctl -w net.ipv4.ip_forward=1
 iptables -t nat -F
 iptables -t nat -A PREROUTING -p tcp --dport 443 -j REDIRECT --to-ports 8443
 
-sslsplit -D -l /root/sslsplit/connections.log -j /root/sslsplit/ -S /root/sslsplit/logdir/ -a /root/sslsplit/toniebox/client.cer -b /root/sslsplit/toniebox/private.key -W /root/sslsplit/gendir/ -M /root/sslsplit/sslkeylogfile.log -t /root/sslsplit/certdir/ -A /root/sslsplit/certdir/prod.de.tbs.toys.pem -c /root/sslsplit/ca.cer -k /root/sslsplit/ca.key https 0.0.0.0 8443
+sslsplit -D -l /root/sslsplit/connections.log -j /root/sslsplit/ -S /root/sslsplit/logdir/ -a /root/sslsplit/toniebox/client.cer -b /root/sslsplit/toniebox/private.key -W /root/sslsplit/gendir/ -M /root/sslsplit/sslkeylogfile.log -t /root/sslsplit/certdir/ -c /root/sslsplit/ca.cer -k /root/sslsplit/ca.key https 0.0.0.0 8443
 ```
 
 # Debian openssl fix
