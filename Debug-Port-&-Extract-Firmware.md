@@ -52,7 +52,9 @@ Use [cc3200tool](https://github.com/ALLTERCO/cc3200tool) to extract the firmware
 2. List files in FatFS `cc3200tool -p /dev/ttyUSB2 --sop2 ~dtr --reset rts list_filesystem`
 3. Extract the files you like `cc3200tool -p /dev/ttyUSB2 --sop2 ~dtr --reset rts read_file /sys/mcuimg.bin ./sys/mcuimg.bin`
 
-# SWD debug mode
-By pulling SOP2 (pin 9) low, SWD debug mode on TCK (pin 7) and TMS (pin 8) can be activated.
+<!--
+ # SWD debug mode
+ By pulling SOP2 (pin 9) low, SWD debug mode on TCK (pin 7) and TMS (pin 8) can be activated.
 
-(...SWD mode needs to be verified. NOT TESTED YET!)
+ (...SWD mode needs to be verified. NOT TESTED YET!)
+-->
