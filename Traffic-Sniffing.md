@@ -60,7 +60,8 @@ cat ca.key prod.de.tbs.toys.cer > prod.de.tbs.toys.pem
 https://github.com/toniebox-reverse-engineering/toniebox/tree/master/tools
 
 # SSLSplit
-As SSLSplit doesn't clone the timestamps you will have to compile sslsplit yourself, including this [Pull request](https://github.com/droe/sslsplit/pull/265).
+As sslsplit doesn't clone the timestamps. You will have to compile sslsplit yourself, including this [Pull request](https://github.com/droe/sslsplit/pull/265).
+Sslsplit doesn't verify the client certificate, so you only need to replace the ca.der on the toniebox.
 ```
 sysctl -w net.ipv4.ip_forward=1
 iptables -t nat -F
