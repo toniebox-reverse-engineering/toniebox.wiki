@@ -56,7 +56,7 @@ Pages contain metadata like the time granule (timestamp) for playback, sequence 
 the real audio data in segments within the page.
 See https://en.wikipedia.org/wiki/Ogg_page
 
-The tonie files are encoded using an opus coder with 112 kbps in VBR mode. (opus header say 96 kbps)
+The tonie files are encoded using an opus coder with around 96-116 kbps in VBR mode. (opus header say 96 kbps)
 The encoder was set up to produce Ogg pages that perfectly fit into a 4k (0x1000) byte sized page.
 As the box seems to read the data from SD into a 4k byte sized buffer, pages are only
 allowed to start at 4k-boundaries and must end at the end of the page. Pages can not cross the 4k boundary, 
