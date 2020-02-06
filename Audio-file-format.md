@@ -36,10 +36,18 @@ The file header is coded using protobuf and contains these fields:
     1. [string]   Audio data SHA-1 hash
     2. [variant]  Audio data length in bytes
     3. [variant]  Audio-ID of OGG audio file, which is the unix time stamp of file creation
-    4. [array(variant)]   Ogg page numbers for Chapters
+    4. [string]   [array of variant] Ogg page numbers for Chapters
     5. [string]   fill bytes „00“ up to <header_len>
    
 To decode the protobuf content, you can use the online decoder at https://protogen.marcgravell.com/decode
+
+Encoding is a bit more tricky, as the tested encoder did not produce the correct data for the 4th field.
+Here the protobuf field type should be "string" and the content should be an array of multiple variants.
+One variant coded page number for every chapter in the file, starting with a zero for the first chapter.
+
+The encoder produced either multiple variant fields with the same field number, or the correct string field
+except for files with only one chapter where it generated only a variant field.
+Long story short, the best choice was to build a custom protobuf encoder.
 
 # Audio data
 
