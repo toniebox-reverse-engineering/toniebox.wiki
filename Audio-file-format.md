@@ -59,8 +59,13 @@ See https://en.wikipedia.org/wiki/Ogg_page
 The tonie files are encoded using an opus coder with 112 kbps in VBR mode. (opus header say 96 kbps)
 The encoder was set up to produce Ogg pages that perfectly fit into a 4k (0x1000) byte sized page.
 As the box seems to read the data from SD into a 4k byte sized buffer, pages are only
-allowed to start at 4k-boundaries and must end at the end of the page. Pages can not cross the 4k boundary.
+allowed to start at 4k-boundaries and must end at the end of the page. Pages can not cross the 4k boundary, 
+else the file is treaten as invalid and gets re-downloaded.
 
 There is no (to me known) way of "padding" data in a page so that the box would accept the data as valid.
 Thus the encoder must be configured in CBR mode with a certain bit rate, such that Ogg page header plus segments
 build up 4k sized blocks starting at 4k-offsets and ending at 4k-offsets.
+For sure there is a way to tell the opus coder "now please produce a segment with n bytes" which can be
+used to fill up the page until it's 4k end.
+But the in experiments used encoder did not have an obvious feature to do this.
+
