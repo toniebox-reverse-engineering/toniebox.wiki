@@ -49,7 +49,7 @@
 | 47 | VDD_ANA2  | | | |
 | 48 | VDD_ABA1  | | | |
 | 49 | VDD_RAM | | | |
-| 50 | GPIO00 | I2S Data1 (DIN) | DAC | |
+| 50 | GPIO00 | I2S Data0 (DIN) | DAC | |
 | 51 | RTC_XTAL_P | | | |
 | 52 | RTC_XTAL_N (GPIO32) | | | |
 | 53 | GPIO30 | I2S ClockO (BCLK) | DAC | |
