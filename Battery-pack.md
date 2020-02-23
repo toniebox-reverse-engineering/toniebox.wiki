@@ -11,4 +11,4 @@ White cable got an NTC (Thermistor)
 * MF58 10kOhm ?
 
 
-* Plug: PHR-3 
+* Plug: jst ph 2mm 3pin
