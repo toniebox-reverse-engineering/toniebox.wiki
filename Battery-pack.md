@@ -4,5 +4,8 @@
 * Size: AA
 
 White cable got an NTC (Thermistor)
-* 20°C - 10kOhm
-* ??? - TBD
+* 22°C - 10kOhm
+* 35°C - 6kOhm
+* MF58 10kOhm ?
+
+* Plug: PHR-3 
