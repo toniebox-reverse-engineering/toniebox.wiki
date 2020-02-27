@@ -57,7 +57,7 @@
 | 55 | GPIO01 | | | TX0 |
 | 56 | VDD_DIG2  | | | |
 | 57 | GPIO02 | BTN01 | Ears | RX0 / big ear|
-| 58 | GPIO03 | | | |
+| 58 | GPIO03 | Power | SD | Low = Power on |
 | 59 | GPIO04 | BTN02 | Ears | small ear |
 | 60 | GPIO05 | ADC | Battery | Battery level analog pin |
 | 61 | GPIO06 | Power | MMA + DAC | High = Power on |
