@@ -18,6 +18,7 @@
 | -- | -- | -- | -- | -- | -- |
 | B-Dev Blue | SciLor | 4.16 | 2824 | 0 |  |
 | B-Dev Blue | SciLor | 4.39 | 3188 | 1 |  |
+| B-Dev Blue | SciLor | 4.44 | 3195 | 1 |  |
 
 Voltage measurement TP38
 ```
