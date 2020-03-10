@@ -19,6 +19,7 @@
 | B-Dev Blue | SciLor | 4.16 | 2824 | 0 |  |
 | B-Dev Blue | SciLor | 4.39 | 3188 | 1 |  |
 
+Voltage measurement TP38
 ```
 from machine import ADC
 p_charger = Pin('GP17', mode=Pin.IN)
