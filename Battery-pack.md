@@ -18,3 +18,12 @@
 | -- | -- | -- | -- | -- | -- |
 | B-Dev Blue | SciLor | 4.16 | 2824 | 0 |  |
 | B-Dev Blue | SciLor | 4.39 | 3188 | 1 |  |
+
+```
+from machine import ADC
+p_charger = Pin('GP17', mode=Pin.IN)
+p_charger.value()
+adc = ADC()
+p_battery = adc.channel(pin='GP5')
+p_battery.value()
+```
