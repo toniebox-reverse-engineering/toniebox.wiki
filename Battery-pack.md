@@ -12,3 +12,9 @@
 
 # Plug
 * JST PH 2mm 3pin
+
+# ADC Voltage Map
+| Box ID | User | voltage in V | ADC raw | charging | notes |
+| -- | -- | -- | -- | -- | -- |
+| B-Dev Blue | SciLor | 4.16 | 2824 | 0 |  |
+| B-Dev Blue | SciLor | 4.39 | 3188 | 1 |  |
