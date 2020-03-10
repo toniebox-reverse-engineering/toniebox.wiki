@@ -21,6 +21,7 @@
 
 Voltage measurement TP38
 ```
+from machine import Pin
 from machine import ADC
 p_charger = Pin('GP17', mode=Pin.IN)
 p_charger.value()
