@@ -15,7 +15,7 @@
 | 13 | FLASH_SPI_DIN | | | |
 | 14 | FLASH_SPI_CS | | | |
 | 15 | GPIO22 | MMA INT1 | MMA | |
-| 16 | TDI (GPIO23) | RF IO4 (over R67) | | |
+| 16 | TDI (GPIO23) | CS | RFID | |
 | 17 | TDO (GPIO24) | Blue LED | LED | |
 | 18 | GPIO28 | RFID IRQ | RFID | |
 | 19 | TCK | Red LED | LED | PWM? / SWD |
