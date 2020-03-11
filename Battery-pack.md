@@ -21,6 +21,7 @@
 | B-Dev Blue | SciLor | 4.390 | 3188 | 1 |  |
 | B-Dev Blue | SciLor | 4.440 | 3195 | 1 | Max |
 | Lila | SciLor | 3.686 | 2489 | 0 |  |
+| Lila | SciLor | 3.659 | 2478 | 0 | Shut Off Message |
 
 Voltage measurement TP38
 ```
