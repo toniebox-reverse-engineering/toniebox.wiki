@@ -16,10 +16,11 @@
 # ADC Voltage Map
 | Box ID | User | voltage in V | ADC raw | charging | notes |
 | -- | -- | -- | -- | -- | -- |
-| B-Dev Blue | SciLor | 4.16 | 2824 | 0 |  |
-| B-Dev Blue | SciLor | 4.25 | 2882 | 0 | Max |
-| B-Dev Blue | SciLor | 4.39 | 3188 | 1 |  |
-| B-Dev Blue | SciLor | 4.44 | 3195 | 1 | Max |
+| B-Dev Blue | SciLor | 4.160 | 2824 | 0 |  |
+| B-Dev Blue | SciLor | 4.250 | 2882 | 0 | Max |
+| B-Dev Blue | SciLor | 4.390 | 3188 | 1 |  |
+| B-Dev Blue | SciLor | 4.440 | 3195 | 1 | Max |
+| Lila | SciLor | 3.686 | 2489 | 0 |  |
 
 Voltage measurement TP38
 ```
