@@ -24,6 +24,7 @@
 | Lila | SciLor | 3.659 | 2478 | 0 | Shut Off Message |
 | Lila | SciLor | 4.26 | 2870 | 0 | Max |
 | Lila | SciLor | 4.47 | 3180 | 1 | Max |
+| Red | SciLor | 3.641 | 2456 | 0 |  |
 
 Voltage measurement TP38
 ```
