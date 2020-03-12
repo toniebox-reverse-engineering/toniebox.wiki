@@ -16,6 +16,7 @@
 # ADC Voltage Map
 | Box ID | User | voltage in V | ADC raw | charging| original battery | notes |
 | -- | -- | -- | -- | -- | -- | -- |
+| B-Dev Blue | SciLor | 3.975 | 2701 | 0 | 1 |  |
 | B-Dev Blue | SciLor | 4.16 | 2824 | 0 | 1 |  |
 | B-Dev Blue | SciLor | 4.25 | 2882 | 0 | 1 | Max |
 | B-Dev Blue | SciLor | 4.39 | 3188 | 1 | 1 |  |
