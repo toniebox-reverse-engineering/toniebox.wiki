@@ -6,7 +6,7 @@
 # Hitting the box for skipping tracks doesn't work
 ## Checks
 * Disabled in the cloud?
-* Battery defect?
+* Other?
 
 # Box gets (very) hot on the charger, works on battery (if still charged)
 ## Checks
