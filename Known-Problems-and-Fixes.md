@@ -17,3 +17,7 @@ The box was plugged into power supply with more than 9V.
 # Box detects no figures
 ## Checks
 * XTAL X2 defect?
+
+# Weak WiFi Signal
+## Checks
+* LDO defect? (U6)
