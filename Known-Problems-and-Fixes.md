@@ -25,3 +25,7 @@ The box was plugged into power supply with more than 9V.
 # Box doesn't have a voice, only sounds
 ## Checks
 * microSD defect?
+
+# Blinks red when woken up or a tonie is placed on
+## Checks
+* microSD defect?
