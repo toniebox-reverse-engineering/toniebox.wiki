@@ -24,4 +24,4 @@ The box was plugged into power supply with more than 9V.
 
 # Box doesn't have a voice, only sounds
 ## Checks
-* microSD defekt?
+* microSD defect?
