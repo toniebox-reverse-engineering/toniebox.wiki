@@ -1,3 +1,5 @@
+Here you find a list of working microSD cards for the box. It seems to be very particular.
+
 # Working
 ## SanDisk
 * 64GB SanDisk Ultra microSDXC I Class 1
