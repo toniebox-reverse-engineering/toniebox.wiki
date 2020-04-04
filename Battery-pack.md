@@ -38,3 +38,9 @@ adc = ADC()
 p_battery = adc.channel(pin='GP5')
 p_battery.value()
 ```
+
+# Photos (Custom Battery Pack) 
+![](https://raw.githubusercontent.com/toniebox-reverse-engineering/toniebox/master/pics/battery_custom_compare.jpg)
+![](https://raw.githubusercontent.com/toniebox-reverse-engineering/toniebox/master/pics/battery_custom1.jpg)
+![](https://raw.githubusercontent.com/toniebox-reverse-engineering/toniebox/master/pics/battery_custom2.jpg)
+![](https://raw.githubusercontent.com/toniebox-reverse-engineering/toniebox/master/pics/battery_custom3.jpg)
