@@ -68,4 +68,5 @@ build up 4k sized blocks starting at 4k-offsets and ending at 4k-offsets.
 For sure there is a way to tell the opus coder "now please produce a segment with n bytes" which can be
 used to fill up the page until it's 4k end.
 But the in experiments used encoder did not have an obvious feature to do this.
+**We have developed a tool called [teddy](https://github.com/toniebox-reverse-engineering/teddy) to encode and decode these files. **
 
