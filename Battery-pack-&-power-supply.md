@@ -4,16 +4,16 @@
 * Cells: 3
 * Size: AA
 
-# NTC (Thermistor) white cable
+## NTC (Thermistor) white cable
 * 22°C - 10kOhm
 * 35°C - 6kOhm
 * 5°C  - 30kOhm 
 * MF58 10kOhm 3950K (Confirmed by Boxine)
 
-# Plug
+## Plug
 * JST PH 2mm 3pin
 
-# ADC Voltage Map
+## ADC Voltage Map
 | Box ID | User | voltage in V | ADC raw | charging| original battery | notes |
 | -- | -- | -- | -- | -- | -- | -- |
 | B-Dev Blue | SciLor | 3.975 | 2701 | 0 | 1 |  |
@@ -39,8 +39,16 @@ p_battery = adc.channel(pin='GP5')
 p_battery.value()
 ```
 
-# Photos (Custom Battery Pack) 
+## Photos (Custom Battery Pack) 
 ![](https://raw.githubusercontent.com/toniebox-reverse-engineering/toniebox/master/pics/battery_custom_compare.jpg)
 ![](https://raw.githubusercontent.com/toniebox-reverse-engineering/toniebox/master/pics/battery_custom1.jpg)
 ![](https://raw.githubusercontent.com/toniebox-reverse-engineering/toniebox/master/pics/battery_custom2.jpg)
 ![](https://raw.githubusercontent.com/toniebox-reverse-engineering/toniebox/master/pics/battery_custom3.jpg)
+
+# Power supply
+* Voltage: 9V
+* Current: 2A
+* Plug 5.5x2.1mm (+9V outer side)
+
+## Photo
+![](https://raw.githubusercontent.com/toniebox-reverse-engineering/toniebox/master/pics/powersupply_station.jpg)
