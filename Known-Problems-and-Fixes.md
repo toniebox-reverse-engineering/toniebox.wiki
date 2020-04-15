@@ -20,7 +20,6 @@ The box was plugged into power supply with more than 9V.
 
 # Weak WiFi Signal
 ## Checks
-* LDO defect? (U6)
 
 # Box doesn't have a voice, only sounds
 ## Checks
