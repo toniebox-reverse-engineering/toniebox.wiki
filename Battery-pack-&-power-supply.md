@@ -47,7 +47,7 @@ p_battery.value()
 
 # Power supply
 * Voltage: 9V
-* Current: 2A
+* Current: 1.5A
 * Plug 5.5x2.1mm (+9V outer side)
 
 ## Photo
