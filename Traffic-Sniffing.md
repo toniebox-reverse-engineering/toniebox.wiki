@@ -4,6 +4,9 @@ The toniebox communicates over https with its servers. It uses its Certificate A
 * prod.de.tbs.toys
 * rtnl.bxcl.de
 
+# Attention!
+Your certificate may be banned if you send to many wrong requests to the Boxine servers. Also currently only one request/response cycle works. So you won't be able to fully man in the middle the box currently. TBD!
+
 # Certificates
 
 ## Certificate conversion
