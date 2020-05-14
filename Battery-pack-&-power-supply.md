@@ -48,7 +48,7 @@ p_battery.value()
 # Power supply
 * Voltage: 9V
 * Current: 1.5A
-* Plug 5.5x2.1mm (+9V outer side)
+* Plug 5.5x2.1mm (+9V inner side)
 
 ## Photo
 ![](https://raw.githubusercontent.com/toniebox-reverse-engineering/toniebox/master/pics/powersupply_station.jpg)
