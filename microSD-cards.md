@@ -1,4 +1,4 @@
-Here you find a list of working microSD cards for the box. It seems to be very particular.
+Here you find a list of working microSD cards for the box. It seems to be very particular. Be sure you format your microSD with fat32.
 
 # Working
 ## SanDisk
