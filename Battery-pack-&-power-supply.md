@@ -13,6 +13,11 @@
 ## Plug
 * JST PH 2mm 3pin
 
+## Cable Length for custom battery packs
+* Black: 17cm
+* Red: 15cm
+* White: 15cm
+
 ## ADC Voltage Map
 | Box ID | User | voltage in V | ADC raw | charging| original battery | notes |
 | -- | -- | -- | -- | -- | -- | -- |
