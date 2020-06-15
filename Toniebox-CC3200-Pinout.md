@@ -61,6 +61,6 @@
 | 59 | GPIO04 | BTN02 | Ears | small ear |
 | 60 | GPIO05 | ADC | Battery | Battery level analog pin |
 | 61 | GPIO06 | Power | MMA + DAC | High = Power on |
-| 62 | GPIO07 | DAC Reset / RFID EN | DAC / RFID | 10ms Low for Reset |
+| 62 | GPIO07 | DAC Reset / RFID EN | DAC / RFID | 10ns Low for Reset |
 | 63 | GPIO08 | I2S Frame Sync (WCLK) | DAC | |
 | 64 | GPIO09 | SD_D0 | SD | |
