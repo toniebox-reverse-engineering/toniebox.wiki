@@ -10,5 +10,5 @@ Here you find a list of working microSD cards for the box. It seems to be very p
 * 32GB Perciron microSD (noname Aliexpress)
 # Not Working
 ## Samsung
-* 512GB SanDisk Ultra microSDXC I 1 Class 10
+* 512GB SanDisk Ultra microSDXC I 1 Class 10 U1 A1
 * 32GB Samsung EVO Plus microSDHC I 1
