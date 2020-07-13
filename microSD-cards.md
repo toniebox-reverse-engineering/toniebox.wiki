@@ -2,6 +2,7 @@ Here you find a list of working microSD cards for the box. It seems to be very p
 
 # Working
 ## SanDisk
+* 128GB SanDisk Ultra microSDXC I 1 A1
 * 64GB SanDisk Ultra microSDXC I 1
 * 16GB SanDisk Ultra microSDXC I 1
 * 8GB SanDisk EDGE microSDHC I 4
