@@ -58,3 +58,29 @@ Use [cc3200tool](https://github.com/toniebox-reverse-engineering/cc3200tool) to 
 
  (...SWD mode needs to be verified. NOT TESTED YET!)
 -->
+
+# Log output
+The original bootloader and the original firmware do some logging to the serial port with baudrate 921600
+ex. "screen /dev/ttyUSB0 921600"
+
+## bootloader
+```
+CC3200 bootloader v1472818501 (09c6374) build: Fri Sep  2 14:15:01 CEST 2016 dl:1.2.0 sl:1.0.1.6 hw:tb-smt-16:1:13
+loaded battery critical level = 3600
+battery_level = 4823
+```
+## original firmware
+```
+QO      (�72-�3�]FWc041b2f13 Nov 17:47E�3�]Jc041b2f0.   (�2EU_V3.0.5-0E�3�]Jc041b2f<:   (�2EU_V3.0.5_stable_branchE�3�]Jc041b2f+)        (�92E�3�]&  (#2E�3�]]Jc041b (2SPE�3�]%#E�3��        2�
+                                                  SP���E�3�]#!  �
+                                                                  (�/�E�3�]20   �
+                                                                                  (<2�E�3�]20   � (=2�
+2%�80USDS�(�5\E�3�]#!E�3� (�9-�z[E�3�]  � (�72E�3�]@>   � (�
+94E36D679CD9E�3�]#!     � (�/��E�3�]#!E�� (�/��E�3�]/�E�� (�02�E�3�]2�3�� #(�02-E�3�]#! � (�/�E�3�]#!   � (�/�E�3�]#!   �  (�/��E�3�]#! �! !(�0E�3�]#!      �" !(�0E�3�]    �# (�2E�3�]     �$ (�02E�3�]    �% (�&2�E�3�]   �& (�&2;E�3�]   �' (�&2�)E�3�]! �( (�&2�)NE�3�] �) (�&2�E�3�]       �* (�&E�3�]#!   �+ (�&@'|E�3�]  �, #(�02-E�3�]  �- (�72E�3�]#!  �. (�5`E�3�]    �/ (�2E�3�];9   �0 (�
+1 (�22"content/00000001/00000000\���E�3�]#!     2 (�u��WE�3�]#! 3 (�9\�E�3�]'%  4 (�52E�3�]     5 (�52E�3�]#!2 E6 (�5u��WE�3�]  ;7 (�62�E�3�]       �8 (�%2E�3�]<:  9 (�2!prod.de.tbs.toys49�E�3�];9        �: (�
+                                                                     2 E�3�]    �; (�2E�3�]     �< (�52E�3�]    = (�22\
+                                                                                                                       E�3�]    ]> (�22E�3�]#!      ]? (�/�E�3�]/-  ]@ (�/2�E�3�]   ^A (�2E�3�]#!   ^B (�/��E�3�]   �C (�%2E�3�]20  �D (Z2E�3�]20   �E (<2�
+/E�3�]20        �F (=2�
+                       E�3�]MK  (G (�22SPGETprod.de.tbs.toys�/v1/ota/4?cv=33545114E�3�]86       �H %(�2rtnl.bxcl.de�L8�E�3�]EC  �I (h2+prod.de.tbs.toys�/v1/ota/4?cv=33545114E�3�]  �J (�82�E�3�]#! 0K (�8�JE�3�]53  L (�>2Fritz!Box 75905037E1B7F880����E�3�]'%  "-M %(�:2QE�3�]QO       #-N(�72-�3�]FWc041b2f13 Nov 17:47E�3�]Jc041b2f0.    $-O(�2EU_V3.0.5-0E�3�]Jc041b2f<:        %-P(�2EU_V3.0.5_stable_branchE�3�]Jc041b2f+)    &-Q �� 8�E�3�].,(�02/qT (�02_B$ 8�E�3�].,�020qU (�02_�� 8�E�3�]0.   1qV (�
+                                                                      2D8�E�3�]
+```
