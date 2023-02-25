@@ -8,9 +8,9 @@
 | 06 | GPIO1 | SS | TRF7962A | |
 | 07 | GPIO2 | MOSI | TRF7962A | |
 | 08 | GPIO3 | MISO | TRF7962A | |
-| 09 | GPIO4 | SCLK / I2C_SDA | TRF7962A / MMA + DAC |
-| 10 | GPIO5 | I2C_SCL | MMA + DAC |
-| 11 | GPIO6 | | | |
+| 09 | GPIO4 | SCLK | TRF7962A |
+| 10 | GPIO5 | I2C_SDA | MMA + DAC |
+| 11 | GPIO6 | I2C_SCL | MMA + DAC | |
 | 12 | GPIO7 | | | |
 | 13 | GPIO8 | | | |
 | 14 | GPIO9 | | | |
