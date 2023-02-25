@@ -33,10 +33,10 @@
 | 29 | VDD_SPI | | | |
 | 30 | SPIHD | | | |
 | 31 | SPIWP | | | |
-| 32 | SPICS0 | | | |
-| 33 | SPIHCLK | | | |
-| 34 | SPIQ | | | |
-| 35 | SPID | | | |
+| 32 | SPICS0 | SCS | SPI flash | via 22Ω |
+| 33 | SPIHCLK | SCK | SPI flash | via 22Ω |
+| 34 | SPIQ | SO | SPI flash | via 22Ω |
+| 35 | SPID | SI | SPI flash | via 22Ω |
 | 36 | SPICLK_N | | | |
 | 37 | SPICLK_P | Power | SD | Low = Power on |
 | 38 | GPIO33 | DAT2 | SD | |
