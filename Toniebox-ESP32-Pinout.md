@@ -31,8 +31,8 @@
 | 28 | SPICS1 | | | |
 | -- | -- | -- | -- | -- |
 | 29 | VDD_SPI | | | |
-| 30 | SPIHD | | | |
-| 31 | SPIWP | | | |
+| 30 | SPIHD | RS | SPI flash | via 100Ω |
+| 31 | SPIWP | WP | SPI flash | via 100Ω |
 | 32 | SPICS0 | SCS | SPI flash | via 22Ω |
 | 33 | SPIHCLK | SCK | SPI flash | via 22Ω |
 | 34 | SPIQ | SO | SPI flash | via 22Ω |
