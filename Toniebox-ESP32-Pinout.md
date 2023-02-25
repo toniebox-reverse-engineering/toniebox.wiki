@@ -39,13 +39,13 @@
 | 35 | SPID | | | |
 | 36 | SPICLK_N | | | |
 | 37 | SPICLK_P | Power | SD | Low = Power on |
-| 38 | GPIO33 | | | |
-| 39 | GPIO34 | | | |
-| 40 | GPIO35 | | | |
-| 41 | GPIO36 | | | |
-| 42 | GPIO37 | | | |
+| 38 | GPIO33 | DAT2 | SD | |
+| 39 | GPIO34 | DAT3 | SD | |
+| 40 | GPIO35 | CLK | SD | |
+| 41 | GPIO36 | DAT0 | SD | |
+| 42 | GPIO37 | DAT1 | SD | |
 | -- | -- | -- | -- | -- |
-| 43 | GPIO38 | | | |
+| 43 | GPIO38 | CMD | SD | |
 | 44 | MTCK | | | |
 | 45 | MTDO | | | |
 | 46 | VDD3P3_CPU | | | |
